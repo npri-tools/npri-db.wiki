@@ -7,17 +7,17 @@ Each row is a different NPRI-reporting facility (specifically, a different NPRI 
 ### Time
 Attributes that describe a facility's operations over time
 * 'ActiveYears': `str` - years facility made a report. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L76)
-* 'NumberOfActiveYears': `int` - count of active years
+* 'NumberOfActiveYears': `int` - count of active years. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L76)
 ### Reports
 Attributes regarding the kinds of things reported in the current year (2022)
-* 'NumberOfReports': `int` - count of reports facility made
-* 'NumberOfSubstances' : `int` - count of different substances facility reported
-* 'NumberOfMedia': `int` - count of different environments - air, land, water, etc. - the facility reported releasing to
-* 'NumberOfMeasureMethods': `int` - count of different methods - e.g. modeling, direct measure - the facility reported
-* 'NumberOfVOCs': `int` - count of VOC species facility reported (caveats)
-* 'NumberOfPAHs': `int` - count of PAHs facility reported
-* 'Substances': `str` - list of chemicals facility reported, separated by ;
-* 'CAS': `str` - list of chemicals facility reported, separated by ;, indicated by Chemical Abstract Service number
+* 'NumberOfReports': `int` - count of reports facility made. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'NumberOfSubstances' : `int` - count of different substances facility reported. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'NumberOfMedia': `int` - count of different environments - air, land, water, etc. - the facility reported releasing to. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'NumberOfMeasureMethods': `int` - count of different methods - e.g. modeling, direct measure - the facility reported. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'NumberOfVOCs': `int` - count of VOC species facility reported (caveats). See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'NumberOfPAHs': `int` - count of PAHs facility reported. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'Substances': `str` - list of chemicals facility reported, separated by ;. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
+* 'CAS': `str` - list of chemicals facility reported, separated by ;, indicated by Chemical Abstract Service number. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
 * 'OtherFacilitiesNearby5km': `int` - count of other NPRI facilities within a 5km radius
 ### Substances
 Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations. Most Recent = 2022.
@@ -47,17 +47,17 @@ Total amounts of Criteria Air Contaminants reported over different time frames. 
 * 'Nitrogen oxides (expressed as nitrogen dioxide) - All Years',
 * 'Volatile Organic Compounds (Total) - All Years', 
 ### Methods
-How substances were disposed of (total amounts)
+How substances were disposed of (total amounts). See [NPRI data dictionary.](https://data-donnees.az.ec.gc.ca/data/substances/plansreports/reporting-facilities-pollutant-release-and-transfer-data/database-all-data-for-all-years/?lang=en)
 * 'On-site Disposal',
 * 'Off-site Recycling', 
 * 'Releases to Air',
-* 'AIR_FLAG': `str` - Y/N if facility reported releasing to air at some point (or in 2022?)
 * 'Off-site Transfers for Recycling',
 * 'Off-site Transfers for Treatment Prior to Final Disposal',
 * 'Releases to Land',
 * 'Off-site Disposal',
 * 'Releases to Water Bodies',
 * 'Fugitive',
+* 'AIR_FLAG': `str` - Y/N if facility reported releasing to air at some point in time. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L239)
 ### CIMD scores
 See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for more information about the CIMD. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L322) for how scores were aggregated to buffers around NPRI facilities.  
 * 'median_instability_2021',
@@ -74,32 +74,33 @@ See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for mor
 * 'Situational vulnerability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 * 'Situational vulnerability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 ### Context
+See [NPRI data dictionary](https://data-donnees.az.ec.gc.ca/data/substances/plansreports/reporting-facilities-pollutant-release-and-transfer-data/database-all-data-for-all-years/?lang=en) for many of these.
 * 'ProvinceID': `int` - number representing different province/territories (e.g. Ontario = 9)
 * 'CensusSubdivisionID',
 * 'EcozoneID',
 * 'ForwardSortationArea',
 * 'WaterSurveyID',
 * 'QuebecWindsorCorridor',
-~* 'CompanyId',~
-~* 'FacilityID',~
-~* 'IdmId',~
+* ~'CompanyId',~
+* ~'FacilityID',~
+* ~'IdmId',~
 * 'CompanyName',
 * 'TradeNameEN',
-~* 'TradeNameFR',~
-~* 'BusinessNumber',~
-~* 'DUNSNumber',~
-~* 'MailingAddressID',~
-~* 'Website',~
+* ~'TradeNameFR',~
+* ~'BusinessNumber',~
+* ~'DUNSNumber',~
+* ~'MailingAddressID',~
+* ~'Website',~
 * 'MostRecentYear',
 * 'Owners',
-~* 'Addresses',~
+* ~'Addresses',~
 * 'NAICSPrimary',
 * 'NAICSTitleEn',
 * 'dauid': `int` - the Census dissemination area the facility is within
-~* 'fac_dauid',~
-~* 'Province',~
+* ~'fac_dauid',~
+* ~'Province',~
 ### Spatial
-* 'geometry': `WKB` - well-known binary representation of the NPRI facility as a point
+* 'geometry': `WKT` - well-known text representation of the NPRI facility as a point
 
 ## Places
 Each row is a different dissemination area
@@ -168,6 +169,6 @@ Reported criteria air contaminant releases from NPRI facilities allocated across
 * 'PM2.5 - Particulate Matter <= 2.5 Micrometers - Allocated',
 * 'Nitrogen oxides (expressed as nitrogen dioxide) - Allocated',
 * 'Volatile Organic Compounds (Total) - Allocated',
-~* 'ProvinceID',~
+* ~'ProvinceID',~
 ### Spatial
-* 'geometry': `WKB` - well-known binary representation of DA boundaries
+* 'geometry': `WKT` - well-known text representation of DA boundaries
