@@ -122,7 +122,13 @@ Each row is a different dissemination area
 * 'Situational vulnerability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 * 'Situational vulnerability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 ### Summarized releases
-Sum total, in tonnes, of criteria air contaminant releases over a given timeframe from facilities within the borders of the dissemination area. Most Recent = 2022.
+Sum total, in tonnes, of criteria air contaminant releases over a given timeframe from facilities within the borders of the dissemination area.
+| Time   | Range                  |
+|---------------|-----------------------|
+| Most Recent   | 2022                  |
+| Past 5 Years  | 2018-2022 (inclusive) |
+| Past 15 Years | 2008-2022 (inclusive) |
+| All Years     | 1993-2022             |
 * 'Carbon monoxide - Most Recent',
 * 'Sulphur dioxide - Most Recent', 'Ammonia (total) - Most Recent',
 * 'PM10 - Particulate Matter <= 10 Micrometers - Most Recent',
