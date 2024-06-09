@@ -18,8 +18,9 @@ Attributes regarding the kinds of things reported in the current year (2022)
 * 'NumberOfPAHs': `int` - count of PAHs facility reported
 * 'Substances': `str` - list of chemicals facility reported, separated by ;
 * 'CAS': `str` - list of chemicals facility reported, separated by ;, indicated by Chemical Abstract Service number
+* 'OtherFacilitiesNearby5km': `int` - count of other NPRI facilities within a 5km radius
 ### Substances
-Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations.
+Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations. Most Recent = 2022.
 * 'Carbon monoxide - Most Recent',
 * 'Sulphur dioxide - Most Recent',
 * 'Ammonia (total) - Most Recent',
@@ -63,15 +64,15 @@ See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for mor
 * 'median_dependency_2021',
 * 'median_composition_2021',
 * 'median_vulnerability_2021',
-* 'Dissemination area (DA) Population',
-* 'Residential instability Quintiles',
-* 'Residential instability Scores',
-* 'Economic dependency Quintiles',
-* 'Economic dependency Scores',
-* 'Ethno-cultural composition Quintiles',
-* 'Ethno-cultural composition Scores',
-* 'Situational vulnerability Quintiles',
-* 'Situational vulnerability Scores',
+* 'Dissemination area (DA) Population': `int` - population of the dissemination area the facility resides in (Census 2021)
+* 'Residential instability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Residential instability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Economic dependency Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Economic dependency Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Ethno-cultural composition Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Ethno-cultural composition Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Situational vulnerability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Situational vulnerability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 ### Context
 * 'ProvinceID': `int` - number representing different province/territories (e.g. Ontario = 9)
 * 'CensusSubdivisionID',
@@ -94,11 +95,11 @@ See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for mor
 ~* 'Addresses',~
 * 'NAICSPrimary',
 * 'NAICSTitleEn',
-* 'dauid': `int` - the Census dissemination are the facility is within
+* 'dauid': `int` - the Census dissemination area the facility is within
 ~* 'fac_dauid',~
 ~* 'Province',~
-* 'OtherFacilitiesNearby5km',
-* 'geometry'
+### Spatial
+* 'geometry': `WKB` - well-known binary representation of the NPRI facility as a point
 
 ## Places
 Each row is a different dissemination area
