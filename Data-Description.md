@@ -79,23 +79,94 @@ See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for mor
 * 'ForwardSortationArea',
 * 'WaterSurveyID',
 * 'QuebecWindsorCorridor',
-* 'CompanyId',
-* 'FacilityID',
-* 'IdmId',
+~* 'CompanyId',~
+~* 'FacilityID',~
+~* 'IdmId',~
 * 'CompanyName',
 * 'TradeNameEN',
-* 'TradeNameFR',
-* 'BusinessNumber',
-* 'DUNSNumber',
-* 'MailingAddressID',
-* 'Website',
+~* 'TradeNameFR',~
+~* 'BusinessNumber',~
+~* 'DUNSNumber',~
+~* 'MailingAddressID',~
+~* 'Website',~
 * 'MostRecentYear',
 * 'Owners',
-* 'Addresses',
+~* 'Addresses',~
 * 'NAICSPrimary',
 * 'NAICSTitleEn',
-* 'dauid',
-* 'fac_dauid',
-* 'Province',
+* 'dauid': `int` - the Census dissemination are the facility is within
+~* 'fac_dauid',~
+~* 'Province',~
 * 'OtherFacilitiesNearby5km',
 * 'geometry'
+
+## Places
+Each row is a different dissemination area
+### Census context
+* 'Province': `str` - name of province or territory (e.g. Ontario)
+* 'Dissemination area (DA) Population': `int` - population of the dissemination area (Census 2021)
+* 'Residential instability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Residential instability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Economic dependency Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Economic dependency Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Ethno-cultural composition Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Ethno-cultural composition Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Situational vulnerability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+* 'Situational vulnerability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
+### Summarized releases
+Sum total, in tonnes, of criteria air contaminant releases over a given timeframe from facilities within the borders of the dissemination area. Most Recent = 2022.
+* 'Carbon monoxide - Most Recent',
+* 'Sulphur dioxide - Most Recent', 'Ammonia (total) - Most Recent',
+* 'PM10 - Particulate Matter <= 10 Micrometers - Most Recent',
+* 'PM2.5 - Particulate Matter <= 2.5 Micrometers - Most Recent',
+* 'Nitrogen oxides (expressed as nitrogen dioxide) - Most Recent',
+* 'Volatile Organic Compounds (Total) - Most Recent',
+* 'Releases to Air - Most Recent',
+* 'Carbon monoxide - Past 5 Years',
+* 'Sulphur dioxide - Past 5 Years', 'Ammonia (total) - Past 5 Years',
+* 'PM10 - Particulate Matter <= 10 Micrometers - Past 5 Years',
+* 'PM2.5 - Particulate Matter <= 2.5 Micrometers - Past 5 Years',
+* 'Nitrogen oxides (expressed as nitrogen dioxide) - Past 5 Years',
+* 'Volatile Organic Compounds (Total) - Past 5 Years',
+* 'Carbon monoxide - Past 15 Years',
+* 'Sulphur dioxide - Past 15 Years',
+* 'Ammonia (total) - Past 15 Years',
+* 'PM10 - Particulate Matter <= 10 Micrometers - Past 15 Years',
+* 'PM2.5 - Particulate Matter <= 2.5 Micrometers - Past 15 Years',
+* 'Nitrogen oxides (expressed as nitrogen dioxide) - Past 15 Years',
+* 'Volatile Organic Compounds (Total) - Past 15 Years',
+* 'Carbon monoxide - All Years', 'Sulphur dioxide - All Years',
+* 'Ammonia (total) - All Years',
+* 'PM10 - Particulate Matter <= 10 Micrometers - All Years',
+* 'PM2.5 - Particulate Matter <= 2.5 Micrometers - All Years',
+* 'Nitrogen oxides (expressed as nitrogen dioxide) - All Years',
+* 'Volatile Organic Compounds (Total) - All Years',
+* 'sum_years': `int` - total number of years all facilities have been active in this dissemination area (each facility's NumberOfActiveYears summed up)
+* 'avg_years': `int` - sum_years divided by the number of facilities in the dissemination area
+### Substances
+These are counts of reports, substances, media, etc. from releases reported in 2022 by facilities in each DA
+* 'NumberOfReports': `int` - count of reports facilities in this DA made
+* 'NumberOfSubstances': `int` - count of different substances facilities in this DA reported
+* 'NumberOfSubstances_Percentile': `float` - percentage rank of this DA in terms of NumberOfSubstances reported
+* 'NumberOfMedia': `int` - count of different environments - air, land, water, etc. - facilities in this DA releasing to
+* 'NumberOfMeasureMethods': `int` - count of different methods - e.g. modeling, direct measure - facilities in this DA reported
+* 'NumberOfVOCs': `int` - count of VOC species facilities in this DA reported (caveats)
+* 'NumberOfPAHs': `int` - count of PAHs facilities in this DA reported
+* 'Substances': `str` - list of chemicals facilities in this DA, separated by ;
+* 'CAS': `str` - list of chemicals facilities in this DA reported, separated by ;, indicated by Chemical Abstract Service number
+* 'FacilitiesActiveIn1990s': `int` - count of facilities active (reporting at least once) in this DA 1993 through 1999
+* 'FacilitiesActiveIn2000s': `int` - count of facilities active (reporting at least once) in this DA 2000 through 2009 
+* 'FacilitiesActiveIn2010s': `int` - count of facilities active (reporting at least once) in this DA 2010 through 2019
+* 'FacilitiesActiveIn2020s': `int` - count of facilities active (reporting at least once) in this DA 2020 through present
+### Allocated releases
+Reported criteria air contaminant releases from NPRI facilities allocated across DAs based on how much they overlap with a 5km buffer around each facility, such that a DA that is not home to any facility may still have emissions allocated to it if it falls within that buffer. The amount allocated is based on what portion of the 5km radius buffer the DA boundaries comprise (releases are allocated proportionately throughout the buffer)
+* 'Carbon monoxide - Allocated',
+* 'Sulphur dioxide - Allocated',
+* 'Ammonia (total) - Allocated',
+* 'PM10 - Particulate Matter <= 10 Micrometers - Allocated',
+* 'PM2.5 - Particulate Matter <= 2.5 Micrometers - Allocated',
+* 'Nitrogen oxides (expressed as nitrogen dioxide) - Allocated',
+* 'Volatile Organic Compounds (Total) - Allocated',
+~* 'ProvinceID',~
+### Spatial
+* 'geometry': `WKB` - well-known binary representation of DA boundaries
