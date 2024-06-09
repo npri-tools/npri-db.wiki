@@ -53,16 +53,16 @@ Total amounts of Criteria Air Contaminants reported over different time frames. 
 * 'Nitrogen oxides (expressed as nitrogen dioxide) - All Years',
 * 'Volatile Organic Compounds (Total) - All Years', 
 ### Methods
-How substances were disposed of (total amounts). See [NPRI data dictionary.](https://data-donnees.az.ec.gc.ca/data/substances/plansreports/reporting-facilities-pollutant-release-and-transfer-data/database-all-data-for-all-years/?lang=en)
-* 'On-site Disposal',
-* 'Off-site Recycling', 
-* 'Releases to Air',
-* 'Off-site Transfers for Recycling',
-* 'Off-site Transfers for Treatment Prior to Final Disposal',
-* 'Releases to Land',
-* 'Off-site Disposal',
-* 'Releases to Water Bodies',
-* 'Fugitive',
+How substances were disposed of. Total amounts, in tonnes, for 2022. See [NPRI data dictionary.](https://data-donnees.az.ec.gc.ca/data/substances/plansreports/reporting-facilities-pollutant-release-and-transfer-data/database-all-data-for-all-years/?lang=en)
+* 'On-site Disposal': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Off-site Recycling': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247) 
+* 'Releases to Air': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Off-site Transfers for Recycling': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Off-site Transfers for Treatment Prior to Final Disposal': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Releases to Land': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Off-site Disposal': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247)
+* 'Releases to Water Bodies': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L247) 
+* 'Fugitive': `float` - See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L261)
 * 'AIR_FLAG': `str` - Y/N if facility reported releasing to air at some point in time. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L239)
 ### CIMD scores
 See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for more information about the CIMD. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L322) for how scores were aggregated to buffers around NPRI facilities.  
