@@ -2,7 +2,7 @@ This page describes the attributes found in the Facilities and Places tables acc
 
 Where appropriate, it links to the NPRI data dictionary itself or to the corresponding SQL statement from which the attribute is calculated.
 
-`~~` indicates attributes to be deleted in future database updates.
+`~-~` indicates attributes to be deleted in future database updates.
 
 ## Facilities
 Each row is a different NPRI-reporting facility (specifically, a different NPRI id)
