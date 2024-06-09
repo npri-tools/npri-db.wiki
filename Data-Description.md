@@ -20,7 +20,12 @@ Attributes regarding the kinds of things reported in the current year (2022)
 * 'CAS': `str` - list of chemicals facility reported, separated by ;, indicated by Chemical Abstract Service number. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L525)
 * 'OtherFacilitiesNearby5km': `int` - count of other NPRI facilities within a 5km radius
 ### Substances
-Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations. Most Recent = 2022.
+Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations. 
+| Most Recent   | 2022                  |
+|---------------|-----------------------|
+| Past 5 Years  | 2018-2022 (inclusive) |
+| Past 15 Years | 2008-2022 (inclusive) |
+| All Years     | 1993-2022             |
 * 'Carbon monoxide - Most Recent',
 * 'Sulphur dioxide - Most Recent',
 * 'Ammonia (total) - Most Recent',
