@@ -22,7 +22,6 @@ Attributes regarding the kinds of things reported in the current year (2022)
 ### Substances
 Total amounts of Criteria Air Contaminants reported over different time frames. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L90) for calculations. 
 | Most Recent   | 2022                  |
-|---------------|-----------------------|
 | Past 5 Years  | 2018-2022 (inclusive) |
 | Past 15 Years | 2008-2022 (inclusive) |
 | All Years     | 1993-2022             |
