@@ -2,6 +2,8 @@ This page describes the attributes found in the Facilities and Places tables acc
 
 Where appropriate, it links to the NPRI data dictionary itself or to the corresponding SQL statement from which the attribute is calculated.
 
+`~~` indicates attributes to be deleted in future database updates.
+
 ## Facilities
 Each row is a different NPRI-reporting facility (specifically, a different NPRI id)
 ### Time
@@ -66,10 +68,10 @@ How substances were disposed of. Total amounts, in tonnes, for 2022. See [NPRI d
 * 'AIR_FLAG': `str` - Y/N if facility reported releasing to air at some point in time. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L239)
 ### CIMD scores
 See [here](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001) for more information about the CIMD. See [here](https://github.com/npri-tools/npri-db/blob/e771637458242af7efefacd578140313f0129270/npri_statements.sql#L322) for how scores were aggregated to buffers around NPRI facilities.  
-* 'median_instability_2021',
-* 'median_dependency_2021',
-* 'median_composition_2021',
-* 'median_vulnerability_2021',
+* 'median_instability_2021': `float` - median Residential Instability index score (2021) for the dissemination areas that fall completely within a buffer of 5km radius around each NPRI facility
+* 'median_dependency_2021': `float` - median Economic Dependency index score (2021) for the dissemination areas that fall completely within a buffer of 5km radius around each NPRI facility
+* 'median_composition_2021': `float` - median Ethno-cultural Composition index score (2021) for the dissemination areas that fall completely within a buffer of 5km radius around each NPRI facility
+* 'median_vulnerability_2021': `float` - median Situational Vulnerability index score (2021) for the dissemination areas that fall completely within a buffer of 5km radius around each NPRI facility
 * 'Dissemination area (DA) Population': `int` - population of the dissemination area the facility resides in (Census 2021)
 * 'Residential instability Quintiles': `int` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
 * 'Residential instability Scores': `float` - see [CIMD](https://www150.statcan.gc.ca/n1/en/catalogue/452000012023001)
