@@ -1,6 +1,4 @@
-# Welcome to the npri-db wiki!
-
-The wiki describes the attributes found in the Facilities and Places tables accessed through the `npri` package (TBD: other tables)
+This page describes the attributes found in the Facilities and Places tables accessed through the `npri` package (TBD: other tables)
 
 Where appropriate, it links to the NPRI data dictionary itself or to the corresponding SQL statement from which the attribute is calculated.
 
